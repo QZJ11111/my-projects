@@ -1,0 +1,34 @@
+# ---- 系统 / 编辑器 ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# ---- MATLAB 临时文件 ----
+*.asv
+*.autosave
+*.m~
+slprj/
+*.slxc
+
+# ---- 大文件（GitHub 单文件硬上限 100MB，网页上传 25MB）----
+*.exe
+*.msi
+*.iso
+*.dat
+*.mat
+*.bin
+*.zip
+*.7z
+*.rar
+
+# ---- Python ----
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 说明：上面被忽略的类型如果确实要提交，用
+#   git add -f 路径/文件名
+# 强制加入。
