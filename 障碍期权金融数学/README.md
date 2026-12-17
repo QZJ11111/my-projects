@@ -86,7 +86,7 @@ $$dS_t = (r - q)S_tdt + \sigma S_tdW_t$$
 
 假设股票价格 $S$ 随着时间 $t$ 变化，一个是稳步上涨（有风险的期望收益 $\mu$），另一个是随机瞎跳（波动率 $\sigma$）。 写成随机微分方程（SDE）就是：
 
-$$dS = \mu S\dt + \sigma SdW$$
+$$dS = \mu Sdt + \sigma SdW$$
 
 这里用 $\mu$ 代表真实的预期收益率，不是前面的 $r$ 哦，后面会把它干掉
 
@@ -128,7 +128,7 @@ $$dV = \left( \frac{\partial V}{\partial t} + \frac{1}{2}\sigma^2 S^2 \frac{\par
 
 你造了一个投资组合 $\Pi$：你买入 1 份期权 $V$，同时做空（卖出） $\Delta$ 份股票。 数学上表示为：
 
-$$\Pi = V - \Delta S$$
+$$\Pi = V - Delta \S$$
 
 无风险对冲就是你既买了个期权，又借了点股票卖掉，一正一负，完美抵消了股票瞎涨瞎跌的风险。
 
