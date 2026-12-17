@@ -128,7 +128,7 @@ $$dV = \left( \frac{\partial V}{\partial t} + \frac{1}{2}\sigma^2 S^2 \frac{\par
 
 你造了一个投资组合 $\Pi$：你买入 1 份期权 $V$，同时做空（卖出） $\Delta$ 份股票。 数学上表示为：
 
-$$\Pi = V - Delta\S$$
+$$\Pi = V - \Delta S$$
 
 无风险对冲就是你既买了个期权，又借了点股票卖掉，一正一负，完美抵消了股票瞎涨瞎跌的风险。
 
@@ -144,7 +144,7 @@ $$\Pi = V - Delta\S$$
 
 你的投资组合的变化量是：
 
-$$d\Pi = dV - Delta\dS$$
+$$d\Pi = dV - \Delta dS$$
 
 把刚才的 $dV$ 和第一步的 $dS$ 统统代进去。为了让风险（ $dW$）彻底消失，你聪明地选择：
 
